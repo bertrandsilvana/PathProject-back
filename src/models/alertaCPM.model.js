@@ -1,4 +1,4 @@
-const db = require('../db/connect/db');
+const db = require('../config/db');
 
 const AlertaCPM = {
   async getAll() {
