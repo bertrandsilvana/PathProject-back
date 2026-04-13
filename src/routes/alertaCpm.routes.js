@@ -8,4 +8,3 @@ router.post('/', alertaCPMController.createAlerta);
 router.delete('/:id', alertaCPMController.deleteAlerta);
 
 module.exports = router;
-
